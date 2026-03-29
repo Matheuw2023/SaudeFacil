@@ -1,0 +1,85 @@
+<svg viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="800" height="560" fill="#f0f2f5"/>
+  <!-- sidebar -->
+  <rect x="0" y="0" width="200" height="560" fill="#1565C0"/>
+  <text x="100" y="44" text-anchor="middle" fill="white" font-size="17" font-weight="bold">SaúdeFácil</text>
+  <text x="100" y="62" text-anchor="middle" fill="#90CAF9" font-size="11">Painel Admin</text>
+  <line x1="20" y1="75" x2="180" y2="75" stroke="#1976D2" stroke-width="1"/>
+  <!-- menu items -->
+  <rect x="10" y="85" width="180" height="36" rx="6" fill="#1976D2"/>
+  <text x="36" y="108" fill="white" font-size="13">📊  Dashboard</text>
+  <text x="36" y="142" fill="#90CAF9" font-size="13">📅  Agendamentos</text>
+  <text x="36" y="178" fill="#90CAF9" font-size="13">👩‍⚕️  Profissionais</text>
+  <text x="36" y="214" fill="#90CAF9" font-size="13">📋  Relatórios</text>
+  <text x="36" y="250" fill="#90CAF9" font-size="13">⚙️  Configurações</text>
+  <!-- header -->
+  <rect x="200" y="0" width="600" height="56" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="224" y="33" fill="#333" font-size="16" font-weight="bold">Dashboard</text>
+  <rect x="680" y="14" width="100" height="28" rx="14" fill="#E3F2FD"/>
+  <text x="730" y="33" text-anchor="middle" fill="#1565C0" font-size="12">Admin ▾</text>
+  <!-- cards de métricas -->
+  <rect x="216" y="72" width="128" height="80" rx="8" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="280" y="100" text-anchor="middle" fill="#888" font-size="11">Agendamentos hoje</text>
+  <text x="280" y="130" text-anchor="middle" fill="#1565C0" font-size="28" font-weight="bold">24</text>
+
+  <rect x="356" y="72" width="128" height="80" rx="8" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="420" y="100" text-anchor="middle" fill="#888" font-size="11">Confirmados</text>
+  <text x="420" y="130" text-anchor="middle" fill="#388E3C" font-size="28" font-weight="bold">18</text>
+
+  <rect x="496" y="72" width="128" height="80" rx="8" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="560" y="100" text-anchor="middle" fill="#888" font-size="11">Cancelamentos</text>
+  <text x="560" y="130" text-anchor="middle" fill="#C62828" font-size="28" font-weight="bold">3</text>
+
+  <rect x="636" y="72" width="128" height="80" rx="8" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="700" y="100" text-anchor="middle" fill="#888" font-size="11">Profissionais ativos</text>
+  <text x="700" y="130" text-anchor="middle" fill="#555" font-size="28" font-weight="bold">7</text>
+
+  <!-- tabela agendamentos do dia -->
+  <rect x="216" y="168" width="548" height="260" rx="8" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="236" y="196" fill="#333" font-size="14" font-weight="bold">Agendamentos de hoje</text>
+  <!-- header tabela -->
+  <rect x="216" y="204" width="548" height="32" fill="#F5F5F5"/>
+  <text x="240" y="225" fill="#666" font-size="12" font-weight="bold">Paciente</text>
+  <text x="380" y="225" fill="#666" font-size="12" font-weight="bold">Profissional</text>
+  <text x="510" y="225" fill="#666" font-size="12" font-weight="bold">Horário</text>
+  <text x="620" y="225" fill="#666" font-size="12" font-weight="bold">Status</text>
+  <!-- linha 1 -->
+  <line x1="216" y1="236" x2="764" y2="236" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="240" y="256" fill="#333" font-size="12">Maria da Silva</text>
+  <text x="380" y="256" fill="#333" font-size="12">Dr. João Souza</text>
+  <text x="510" y="256" fill="#333" font-size="12">08:00</text>
+  <rect x="614" y="242" width="76" height="20" rx="10" fill="#E8F5E9"/>
+  <text x="652" y="256" text-anchor="middle" fill="#388E3C" font-size="11">Confirmado</text>
+  <!-- linha 2 -->
+  <line x1="216" y1="268" x2="764" y2="268" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="240" y="288" fill="#333" font-size="12">Carlos Oliveira</text>
+  <text x="380" y="288" fill="#333" font-size="12">Dra. Ana Pereira</text>
+  <text x="510" y="288" fill="#333" font-size="12">08:30</text>
+  <rect x="614" y="274" width="76" height="20" rx="10" fill="#FFF3E0"/>
+  <text x="652" y="288" text-anchor="middle" fill="#E65100" font-size="11">Pendente</text>
+  <!-- linha 3 -->
+  <line x1="216" y1="300" x2="764" y2="300" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="240" y="320" fill="#333" font-size="12">Ana Costa</text>
+  <text x="380" y="320" fill="#333" font-size="12">Dr. João Souza</text>
+  <text x="510" y="320" fill="#333" font-size="12">09:00</text>
+  <rect x="614" y="306" width="76" height="20" rx="10" fill="#E8F5E9"/>
+  <text x="652" y="320" text-anchor="middle" fill="#388E3C" font-size="11">Confirmado</text>
+  <!-- linha 4 -->
+  <line x1="216" y1="332" x2="764" y2="332" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="240" y="352" fill="#333" font-size="12">Pedro Santos</text>
+  <text x="380" y="352" fill="#333" font-size="12">Dra. Ana Pereira</text>
+  <text x="510" y="352" fill="#333" font-size="12">09:30</text>
+  <rect x="614" y="338" width="76" height="20" rx="10" fill="#FFEBEE"/>
+  <text x="652" y="352" text-anchor="middle" fill="#C62828" font-size="11">Cancelado</text>
+  <!-- linha 5 -->
+  <line x1="216" y1="364" x2="764" y2="364" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="240" y="384" fill="#333" font-size="12">Joana Lima</text>
+  <text x="380" y="384" fill="#333" font-size="12">Dr. Marcos Freitas</text>
+  <text x="510" y="384" fill="#333" font-size="12">10:00</text>
+  <rect x="614" y="370" width="76" height="20" rx="10" fill="#E8F5E9"/>
+  <text x="652" y="384" text-anchor="middle" fill="#388E3C" font-size="11">Confirmado</text>
+  <!-- ver mais -->
+  <text x="490" y="416" text-anchor="middle" fill="#2196F3" font-size="12">Ver todos os agendamentos →</text>
+  <!-- label -->
+  <text x="490" y="540" text-anchor="middle" fill="#bbb" font-size="11">Wireframe — Painel do Administrador (Web)</text>
+</svg>

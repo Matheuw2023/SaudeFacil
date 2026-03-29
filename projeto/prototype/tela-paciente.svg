@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 650" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="400" height="650" fill="#f5f5f5"/>
+  <!-- header -->
+  <rect x="0" y="0" width="400" height="56" fill="#2196F3"/>
+  <text x="20" y="34" fill="white" font-size="18" font-weight="bold">Minhas Consultas</text>
+  <!-- saudação -->
+  <text x="20" y="85" fill="#333" font-size="15" font-weight="bold">Olá, Maria!</text>
+  <text x="20" y="104" fill="#888" font-size="13">Confira seus agendamentos abaixo</text>
+  <!-- card consulta 1 (confirmada) -->
+  <rect x="20" y="120" width="360" height="100" rx="8" fill="white" stroke="#ddd" stroke-width="1"/>
+  <rect x="20" y="120" width="6" height="100" rx="3" fill="#4CAF50"/>
+  <text x="38" y="148" fill="#333" font-size="14" font-weight="bold">Clínica Geral</text>
+  <rect x="290" y="128" width="82" height="22" rx="11" fill="#E8F5E9"/>
+  <text x="331" y="143" text-anchor="middle" fill="#388E3C" font-size="11" font-weight="bold">Confirmado</text>
+  <text x="38" y="168" fill="#555" font-size="13">Dr. João Souza</text>
+  <text x="38" y="188" fill="#888" font-size="12">📅 10/04/2025 às 08:00</text>
+  <text x="38" y="205" fill="#888" font-size="12">📍 Posto de Saúde Central</text>
+  <!-- card consulta 2 (pendente) -->
+  <rect x="20" y="236" width="360" height="100" rx="8" fill="white" stroke="#ddd" stroke-width="1"/>
+  <rect x="20" y="236" width="6" height="100" rx="3" fill="#FF9800"/>
+  <text x="38" y="264" fill="#333" font-size="14" font-weight="bold">Pediatria</text>
+  <rect x="296" y="244" width="76" height="22" rx="11" fill="#FFF3E0"/>
+  <text x="334" y="259" text-anchor="middle" fill="#E65100" font-size="11" font-weight="bold">Pendente</text>
+  <text x="38" y="284" fill="#555" font-size="13">Dra. Ana Pereira</text>
+  <text x="38" y="304" fill="#888" font-size="12">📅 17/04/2025 às 09:30</text>
+  <text x="38" y="321" fill="#888" font-size="12">📍 Posto de Saúde Central</text>
+  <!-- card consulta 3 (cancelada) -->
+  <rect x="20" y="352" width="360" height="100" rx="8" fill="white" stroke="#ddd" stroke-width="1"/>
+  <rect x="20" y="352" width="6" height="100" rx="3" fill="#F44336"/>
+  <text x="38" y="380" fill="#999" font-size="14" font-weight="bold">Clínica Geral</text>
+  <rect x="292" y="360" width="80" height="22" rx="11" fill="#FFEBEE"/>
+  <text x="332" y="375" text-anchor="middle" fill="#C62828" font-size="11" font-weight="bold">Cancelado</text>
+  <text x="38" y="400" fill="#aaa" font-size="13">Dr. João Souza</text>
+  <text x="38" y="420" fill="#bbb" font-size="12">📅 05/04/2025 às 10:00</text>
+  <text x="38" y="437" fill="#bbb" font-size="12">📍 Posto de Saúde Central</text>
+  <!-- botão novo agendamento -->
+  <rect x="20" y="472" width="360" height="46" rx="8" fill="#2196F3"/>
+  <text x="200" y="500" text-anchor="middle" fill="white" font-size="15" font-weight="bold">+ Novo Agendamento</text>
+  <!-- nav bar inferior -->
+  <rect x="0" y="590" width="400" height="60" fill="white" stroke="#eee" stroke-width="1"/>
+  <text x="66"  y="618" text-anchor="middle" fill="#2196F3" font-size="11">🏠</text>
+  <text x="66"  y="632" text-anchor="middle" fill="#2196F3" font-size="10" font-weight="bold">Início</text>
+  <text x="200" y="618" text-anchor="middle" fill="#aaa" font-size="11">📋</text>
+  <text x="200" y="632" text-anchor="middle" fill="#aaa" font-size="10">Histórico</text>
+  <text x="334" y="618" text-anchor="middle" fill="#aaa" font-size="11">👤</text>
+  <text x="334" y="632" text-anchor="middle" fill="#aaa" font-size="10">Perfil</text>
+  <text x="200" y="580" text-anchor="middle" fill="#bbb" font-size="11">Wireframe — Painel do Paciente</text>
+</svg>
